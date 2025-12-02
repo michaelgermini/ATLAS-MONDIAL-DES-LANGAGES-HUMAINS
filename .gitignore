@@ -1,0 +1,53 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+._*
+
+# IDE / Éditeurs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Fichiers temporaires
+*.tmp
+*.log
+*.bak
+*.cache
+
+# Fichiers de build (si applicable)
+dist/
+build/
+*.o
+*.pyc
+__pycache__/
+
+# Fichiers de sauvegarde
+*.orig
+*.rej
+
+# Fichiers personnels / notes
+notes.md
+TODO.md
+*.personal.*
+
+# Node modules (si jamais utilisé)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Python (si jamais utilisé)
+*.py[cod]
+__pycache__/
+venv/
+env/
+
+# Fichiers de configuration locaux
+.env
+.env.local
+config.local.*
+
